@@ -1,0 +1,43 @@
+body {
+    background-color: skyblue;
+}
+
+.navbar-brand {
+    color: black;
+}
+
+.product-image {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.product-card {
+    height: 100%;
+    overflow: hidden;
+}
+
+.product-image {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    padding: 12px;
+}
+
+.product-title {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.product-description {
+    font-size: 0.875rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
